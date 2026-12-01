@@ -1,0 +1,50 @@
+{
+  "id": "/",
+  "name": "বল বাই বল: ক্রিকেট স্কোরকার্ড",
+  "short_name": "বল বাই বল",
+  "description": "বাংলায় ক্রিকেট স্কোরার। Invite লিংকে ক্লিক করলেই ম্যাচ দেখা যায়।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#060a16",
+  "theme_color": "#060a16",
+  "categories": [
+    "sports"
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.bolbybol.app"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
+}
